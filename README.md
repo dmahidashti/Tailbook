@@ -1,8 +1,17 @@
 # Tailbook
 
-A Jet Age–styled home page, aircraft history lookup, live nearby traffic and a
-personal flight log. It runs
-entirely on your Mac with one command and keeps your log in a local SQLite file.
+I love planes. Sometimes my flight gets delayed for hours, and I end up
+watching planes come and go from the gate. I built Tailbook so I could
+look up the planes I spot by tail number and keep my own private record
+of the ones I’ve seen.
+
+Tailbook runs on your Mac. You can explore aircraft history, see what’s
+flying nearby and keep a personal flight log. The Jet Age design is a nod
+to the era of early jet travel.
+
+Your recent searches, saved planes and flight log stay on your device.
+Tailbook looks up aircraft history locally. To show live flight details,
+it sends the tail number to external flight data providers.
 
 ## Run it
 
