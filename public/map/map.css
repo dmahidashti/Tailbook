@@ -1,0 +1,19 @@
+.locator{margin-top:21px;position:relative;isolation:isolate}
+.chart{height:clamp(300px,37vh,450px);border:1px solid #cedceb;border-radius:14px;background:#cde6fa;z-index:0;font-family:inherit}
+.locator .leaflet-control-zoom{border:1px solid #b3c6d8;border-radius:9px;overflow:hidden}
+.locator .leaflet-control-zoom a{width:36px;height:36px;line-height:36px;color:#14305c}
+.locator .leaflet-control-attribution{font-size:11px;background:#ffffffe3}
+.maptools{position:absolute;top:12px;right:12px;display:flex;background:white;border-radius:9px;padding:3px;box-shadow:0 1px 7px #10365c33}
+.maptools button{color:#1d426c;padding:7px 11px;font-size:14px;border-radius:6px}
+.maptools button[aria-pressed=true]{background:#165be6;color:white}
+.marker svg{width:38px;height:38px;filter:drop-shadow(0px 2px 2px #122b5960)}
+.marker{color:#1454e0}
+.marker.archived{color:#aa4c0a}
+.marker b,.hub b{background:#11305b;color:white;font-size:13px;padding:4px 9px;border-radius:6px;letter-spacing:.3px;display:block;width:max-content;position:absolute;top:42px;left:50%;transform:translateX(-50%);box-shadow:0 2px 6px #081c3930}
+.hub b{top:-32px;font-size:12px}.hub{border-radius:50%;background:#193f77;border:3px solid white;box-shadow:0 1px 5px #233b6e66}
+.town{white-space:nowrap;font-size:13px;color:#405369;text-shadow:0 1px white,1px 0 white,-1px 0 white,0 -1px white;text-align:center}
+.readout{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:9px;color:#536784;font-size:14px;align-items:center}
+.readout strong{color:#99520b}.readout strong.current{color:#046847}
+.readout a{margin-left:auto}
+@media(max-width:550px){.chart{height:310px}.readout a{margin-left:0}.maptools button{padding:6px 9px}.locator .leaflet-control-attribution{font-size:10px}}
+.paths{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;margin-top:10px}.paths button{font-size:14px;gap:8px;padding:5px 0;color:#20436d}.paths button span{width:32px}.paths button[aria-pressed=false]{opacity:.55;text-decoration:line-through}.paths small{font-size:14px}

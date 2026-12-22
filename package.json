@@ -1,0 +1,15 @@
+{
+  "name": "tailbook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aircraft history, nearby traffic and a personal flight log, run locally.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node local.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check local.mjs && for f in worker/*.mjs public/*.js tests/*.mjs public/map/map.js public/map/path.js; do node --check $f || exit 1; done"
+  }
+}

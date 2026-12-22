@@ -1,0 +1,92 @@
+/* Jet Age theme for the whole app. Loaded last, so equal-specificity rules here win. */
+:root{--tb-paper:#efe6d2;--tb-card:#fbf6ea;--tb-ink:#1d3b3a;--tb-muted:#56695e;--tb-accent:#d9572b;--tb-amber:#f2c14e;--tb-board:#111;--tb-board-ink:#f7e7b4;--tb-scope:#16302f;--tb-line:#1d3b3a33;--tb-display:Futura,"Century Gothic","Avenir Next",sans-serif;--tb-mono:"Courier New",ui-monospace,monospace}
+body{background:var(--tb-paper);color:var(--tb-ink);font-family:var(--tb-display)}
+p,small,.muted,footer{color:var(--tb-muted)}
+a{color:var(--tb-ink);text-decoration:underline;text-decoration-color:var(--tb-accent);text-underline-offset:2px}
+a:hover,button:hover{color:var(--tb-accent)}
+h1{font-family:var(--tb-display);letter-spacing:-.5px}
+h2 svg,form svg{color:var(--tb-accent)}
+/* Header and menu */
+header{background:var(--tb-ink);border-bottom:3px double var(--tb-paper)}
+header nav button{color:var(--tb-paper)}
+header nav button:hover{color:var(--tb-amber)}
+.brand{color:var(--tb-paper);text-transform:uppercase;letter-spacing:3px;font-size:22px}
+.brand i{background:var(--tb-accent);border-radius:4px}
+.views{border-bottom:3px double var(--tb-ink)}
+.views button{color:var(--tb-muted);text-transform:uppercase;letter-spacing:2px;font-size:13px;font-family:var(--tb-display)}
+.views button[aria-pressed=true],#homeView[aria-pressed=true]{color:var(--tb-accent);border-color:var(--tb-accent)}
+/* Cards, forms, buttons */
+.panel,article,dialog{background:var(--tb-card);border:2px solid var(--tb-ink);border-radius:4px;box-shadow:6px 6px 0 var(--tb-ink)}
+dialog::backdrop{background:#1d3b3a99}
+form{background:var(--tb-card);border:2px solid var(--tb-ink);border-radius:4px;box-shadow:none}
+form:focus-within{border-color:var(--tb-accent)}
+input{font-family:var(--tb-mono)}
+select{background:var(--tb-card);border:2px solid var(--tb-ink);border-radius:3px}
+.blue{background:var(--tb-ink);color:var(--tb-paper);border-radius:3px}
+.blue:hover{background:var(--tb-accent);color:var(--tb-card)}
+.examples button{color:var(--tb-ink);font-family:var(--tb-mono)}
+summary{color:var(--tb-ink)}
+#msg{color:var(--tb-accent)}
+/* Registration */
+.hero{background:linear-gradient(110deg,var(--tb-card),#f3d98f)}
+.featured{background:linear-gradient(105deg,var(--tb-card) 0%,#f6e3a8 30%,#e9b75a 45%)}
+.label{color:var(--tb-muted);font-family:var(--tb-mono)}
+.reg{font-family:var(--tb-mono);letter-spacing:2px}
+.owner{color:var(--tb-muted)}
+.save{background:var(--tb-card);border:2px solid var(--tb-ink);color:var(--tb-accent)}
+.caption{background:#fbf6eadb;color:var(--tb-muted)}
+.stat{border-left:1px dashed var(--tb-line)}
+.stat span,.fact span{color:var(--tb-muted)}
+.event time{color:var(--tb-muted);font-family:var(--tb-mono)}
+.event section{border-left-color:#d9572b55}
+.event section:before{background:var(--tb-accent);box-shadow:0 0 0 1px var(--tb-ink)}
+.fact{border-bottom:1px dashed var(--tb-line)}
+.links a{font-family:var(--tb-mono)}
+.status .fresh{color:#2f7d4a}
+.flightfields small{color:var(--tb-muted)}
+/* Nearby */
+.nearControls form{background:var(--tb-card)}
+.nearControls button:not(.blue),.nearPanel button:not(.nearItem),.nearItem strong{color:var(--tb-ink)}
+.nearControls button:not(.blue):hover,.nearPanel button:not(.nearItem):hover{color:var(--tb-accent)}
+.nearHead,.nearFoot{background:var(--tb-card)}
+.nearHead h2{font-family:var(--tb-display)}
+.nearFoot span:first-child{color:#b07d12}
+.nearItem{background:var(--tb-card);border-color:var(--tb-line);font-family:var(--tb-mono)}
+.nearItem:hover{background:#f3ead4}
+.nearItem strong{font-family:var(--tb-mono)}
+#skyMap{background:var(--tb-scope)}
+#skyMap.retro .leaflet-tile-pane{filter:sepia(.6) hue-rotate(125deg) saturate(.55) brightness(.92) contrast(.95)}
+.centerDot{background:var(--tb-accent);border-color:var(--tb-card)}
+.skyPopup b{font-family:var(--tb-mono)}
+.skyPopup button{color:var(--tb-ink)}
+.nearPanel .leaflet-popup-content-wrapper{background:var(--tb-card);color:var(--tb-ink);border:2px solid var(--tb-ink);border-radius:3px;box-shadow:4px 4px 0 var(--tb-ink)}
+#nearWarning{color:var(--tb-accent)}
+/* My flights */
+#journal .tools button,#journal select,#journal input:not([hidden]){background:var(--tb-card);border:2px solid var(--tb-ink);border-radius:3px;color:var(--tb-ink)}
+#journal .tools button.blue{background:var(--tb-ink);color:var(--tb-paper);border-color:var(--tb-ink)}
+#journal .stats button{background:var(--tb-card);border:2px solid var(--tb-ink);border-radius:4px;box-shadow:4px 4px 0 var(--tb-ink);color:var(--tb-muted)}
+#journal .stats button[aria-pressed=true]{background:var(--tb-ink);color:var(--tb-paper);border-color:var(--tb-ink)}
+#journal .stats b{color:var(--tb-accent);font-family:var(--tb-display)}
+#journal .stats button[aria-pressed=true] b{color:var(--tb-amber)}
+#journal details{background:var(--tb-card);border-bottom:1px dashed var(--tb-line)}
+#journal summary:after{color:var(--tb-accent)}
+#journal summary strong{font-family:var(--tb-mono);color:var(--tb-ink)}
+#journal summary span{color:var(--tb-ink)}
+#journal small{color:var(--tb-muted)}
+#journal .logList{border:2px solid var(--tb-ink);border-radius:4px;box-shadow:6px 6px 0 var(--tb-ink);overflow:hidden}
+#journal .airlineTable{background:var(--tb-card);border:2px solid var(--tb-ink)}
+#journal .airlineTable th{background:var(--tb-ink);color:var(--tb-paper);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
+#journal .airlineTable td{border-bottom:1px dashed var(--tb-line)}
+#journal .airlineTable td:first-child{font-weight:600}
+#journal .airlineFun b{color:var(--tb-accent)}
+#atlasWrap{background:var(--tb-card);border:2px solid var(--tb-ink);border-radius:4px;box-shadow:6px 6px 0 var(--tb-ink)}
+#atlas{background:radial-gradient(ellipse at 45% 40%,#25504d,#0e2221)}
+#atlas .leaflet-control-attribution{background:#0e2221da;color:var(--tb-board-ink)}
+#atlasWrap .bar button{color:var(--tb-ink)}
+#atlasWrap .period button{color:var(--tb-muted)}
+#atlasWrap .period button[aria-pressed=true]{background:var(--tb-ink);color:var(--tb-paper)}
+#atlasInfo{color:var(--tb-muted)}
+.leaflet-control-zoom a{color:var(--tb-ink)}
+form input,.nearControls input{background:transparent}
+@media(max-width:650px){.views{gap:12px}.views button{letter-spacing:.6px;font-size:11.5px}.views button svg{width:15px}.brand{letter-spacing:1.5px;font-size:18px}}
+@media(max-width:380px){.views button{font-size:10.5px;letter-spacing:.3px}.views{gap:9px}}

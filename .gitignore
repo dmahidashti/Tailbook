@@ -1,0 +1,19 @@
+# Private data (never commit)
+/tailbook-local.sqlite*
+/private-backup.json
+/backups/
+/tailbook-secrets.json
+
+# Registry rebuild downloads
+/registry-sources/
+
+# OS and editor metadata
+.DS_Store
+node_modules/
+__pycache__/
+
+*.sqlite*
+*.csv
+.env*
+Tailbook-*.json
+bts-proposal.json
