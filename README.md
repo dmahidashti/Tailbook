@@ -1,9 +1,10 @@
 # Tailbook
 
-I love planes. Sometimes my flight gets delayed for hours, and I end up
-watching planes come and go from the gate. I built Tailbook so I could
-look up the planes I spot by tail number and keep my own private record
-of the ones I’ve seen.
+Give me a window seat at the gate and a few hours of flight delays, and
+sooner or later I’ll be wondering where every plane on the tarmac is headed.
+
+That’s how Tailbook started. I wanted to look up a plane the moment I
+spotted its tail number and keep a private list of my finds.
 
 Tailbook runs on your Mac. You can explore aircraft history, see what’s
 flying nearby and keep a personal flight log. The Jet Age design is a nod
