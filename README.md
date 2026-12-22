@@ -10,6 +10,8 @@ Tailbook runs on your Mac. You can explore aircraft history, see what’s
 flying nearby and keep a personal flight log. The Jet Age design is a nod
 to the era of early jet travel.
 
+My plan is to develop this into an iOS app eventually, with a point and identify feature. 
+
 Your recent searches, saved planes and flight log stay on your device.
 Tailbook looks up aircraft history locally. To show live flight details,
 it sends the tail number to external flight data providers.
